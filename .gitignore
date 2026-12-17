@@ -1,0 +1,8 @@
+﻿*.o
+*.exe
+*.out
+Debug/
+Release/
+.vs/
+x64/
+*.vcxproj.user
